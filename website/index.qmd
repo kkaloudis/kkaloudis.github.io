@@ -23,6 +23,8 @@ My academic background spans Bayesian inference, statistical learning
 and nonlinear dynamics, with research and teaching experience in 
 Greece, Italy and Kazakhstan.
 
+My work sits at the intersection of methodological rigour and the practical demands of traded risk environments.
+
 :::
 
 ::: {.column width="25%"}
@@ -54,7 +56,7 @@ Deterministic and Random dynamical systems, nonlinear time series analysis.
 ::: {.topic}
 **Statistical machine learning**
 
-Statistical learning and scientific computing.
+Statistical learning, uncertainty quantification and scientific computing.
 :::
 :::
 
