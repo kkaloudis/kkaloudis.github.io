@@ -26,9 +26,6 @@ Greece, Italy and Kazakhstan.
 
 My work sits at the intersection of methodological rigour and the practical demands of traded risk environments.
 
-[ORCID](https://orcid.org/0000-0002-5782-7493) |
-[Email](mailto:konst.kaloudis@gmail.com)
-
 :::
 
 ::: {.column width="25%"}
@@ -39,29 +36,43 @@ My work sits at the intersection of methodological rigour and the practical dema
 
 ::::
 
-## Areas of interest
+## Expertise & Research Interests
 
-::: {.expertise}
-::: {.topic}
-**Quantitative finance**
+::: {.interest-primary}
 
-Financial risk modelling, market and counterparty credit risk, model validation.
+### Quantitative Finance & Risk Management
+
+Financial risk modelling, with an emphasis on model development,
+independent validation and regulatory methodologies.
+
+- Market and counterparty credit risk
+- Derivatives pricing and exposure modelling [add asset classes]
+- Backtesting, benchmarking and stress testing
+- Capital frameworks: Basel III, FRTB
+- Model risk governance: SS1/23 (PRA), SR 11-7 (Federal Reserve)
+
 :::
-::: {.topic}
-**Computational statistics**
 
-Bayesian (nonparametric) inference, Statistical Mechanics and Monte Carlo methods.
-:::
-::: {.topic}
-**Nonlinear dynamics**
+::: {.interest-grid}
 
-Deterministic and Random dynamical systems, nonlinear time series analysis.
-:::
-::: {.topic}
-**Statistical machine learning**
+::: {.interest-secondary}
 
-Statistical learning, uncertainty quantification and scientific computing.
+### Computational Statistics
+
+Bayesian inference, Bayesian nonparametrics, statistical learning,
+Monte Carlo methods and numerical optimisation.
+
 :::
+
+::: {.interest-secondary}
+
+### Nonlinear Dynamics
+
+Random dynamical systems, chaotic dynamics, complex systems
+and mathematical modelling.
+
+:::
+
 :::
 
 ## Academic background
