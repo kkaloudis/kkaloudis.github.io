@@ -32,7 +32,9 @@ website:
         aria-label: ORCID
       - icon: envelope
         href: mailto:konst.kaloudis@gmail.com
-        aria-label: Email  page-footer:
+        aria-label: Email  
+        
+page-footer:
     left: "© Konstantinos Kaloudis"
     right: "Built with Quarto"
 format:
