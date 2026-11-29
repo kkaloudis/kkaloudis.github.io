@@ -17,7 +17,6 @@ website:
       - href: projects/index.qmd
         text: Projects
     right:
-  right:
       - icon: github
         href: https://github.com/kkaloudis
         aria-label: GitHub
@@ -35,7 +34,6 @@ website:
         aria-label: Email  
         
 page-footer:
-    left: "© Konstantinos Kaloudis"
     right: "Built with Quarto"
 format:
   html:
