@@ -1,29 +1,91 @@
 ---
 title: Experience
+toc: true
+toc-depth: 2
 ---
 
 ## Industry
 
-### Qfin Ltd
+### Qfin Ltd — Risk Manager
 
-Traded risk quant. Financial model development and independent validation, including market and counterparty credit risk.
+*June 2024 – Present | Athens, Greece*
 
-### Kaizen Gaming
+Quantitative risk consulting for leading UK investment banks, focusing on financial risk model development and independent validation across first and second lines of defence (1LoD and 2LoD).
 
-Quantitative modelling and pricing automation for derivative markets, as part of the Quants Team.
+Selected projects and responsibilities:
 
-## Academia
+- Led methodology reviews, performance assessments and stress testing of counterparty credit risk (CCR) models, covering interest rates, foreign exchange, option pricing and credit risk factor simulation.
+- Developed a bespoke model for VaR and stressed VaR calculations in periods of sparse or missing market data.
+- Performed independent validation of liquidity reserve models under SR 11-7, with particular emphasis on backtesting and stress-testing methodologies.
+- Participated in the evaluation of AI-driven automation for model documentation workflows.
 
-### University of the Aegean, Greece
+### Kaizen Gaming — Quantitative Analyst
 
-Postdoctoral researcher and adjunct lecturer, Department of Statistics and Actuarial-Financial Mathematics.
+*October 2022 – June 2024 | Athens, Greece*
 
-### Nazarbayev University, Kazakhstan
+Worked within the Quants Team on modelling, pricing automation and statistical analysis.
 
-Postdoctoral researcher, Department of Mathematics, working with Prof. Tassos Bountis.
+- Automation of derivative market pricing models.
+- Development and application of Monte Carlo simulation methods.
+- Sports analytics and empirical data analysis.
 
-### Italian National Research Council (CNR), Italy
+### VPRC — Statistical Analyst Intern
 
-Postdoctoral researcher in Naples, working with Dr. Lucia Russo.
+*October 2013 – January 2014 | Athens, Greece*
 
+Statistical analysis of electoral polling and public opinion survey data.
+
+## Academic Experience
+
+### University of the Aegean — Adjunct Lecturer
+
+*February 2022 – September 2023 | Samos, Greece*
+
+Department of Statistics and Actuarial-Financial Mathematics.
+
+- Lecturer of Computational Statistics within the MSc programme in Statistics and Data Analysis.
+- Supervision of MSc theses.
+
+### Italian National Research Council (CNR) & Toyota Europe — Postdoctoral Researcher
+
+*July 2020 – July 2021 | Naples, Italy*
+
+Research in statistics and mathematical modelling of complex systems, with applications to autonomous driving and mobility in smart cities.
+
+### Nazarbayev University — Postdoctoral Researcher
+
+*June 2019 – June 2020 | Nur-Sultan, Kazakhstan*
+
+Research in statistical learning and nonlinear dynamics, with applications to mechanical engineering and material modelling.
+
+### University of the Aegean — Teaching Assistant
+
+*September 2014 – September 2018 | Samos, Greece*
+
+Teaching across undergraduate mathematics and statistics courses, including calculus, probability, measure theory, real analysis, econometrics, linear regression and simulation methods.
+
+## Education
+
+### PhD in Statistics
+
+*2015 – 2019 | University of the Aegean*
+
+Department of Statistics and Actuarial-Financial Mathematics.
+
+### MSc in Statistics and Data Analysis
+
+*2012 – 2014 | University of the Aegean*
+
+Department of Statistics and Actuarial-Financial Mathematics.
+
+### Degree in Mathematics (Ptychion)
+
+*2007 – 2012 | University of Ioannina*
+
+Department of Mathematics.
+
+## Honours and Awards
+
+- **2014:** YPATIA PhD Scholarship, School of Sciences, University of the Aegean.
+- **2014:** MSc distinction, University of the Aegean.
 For professional updates, see [LinkedIn](https://www.linkedin.com/in/konstantinos-kaloudis-359007a8/).
