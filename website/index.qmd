@@ -46,7 +46,7 @@ Financial risk modelling, with an emphasis on model development,
 independent validation and regulatory methodologies.
 
 - Market and counterparty credit risk
-- Derivatives pricing and exposure modelling [add asset classes]
+- Derivatives pricing and exposure modelling
 - Backtesting, benchmarking and stress testing
 - Capital frameworks: Basel III, FRTB
 - Model risk governance: SS1/23 (PRA), SR 11-7 (Federal Reserve)
@@ -59,8 +59,7 @@ independent validation and regulatory methodologies.
 
 ### Computational Statistics
 
-Bayesian inference, Bayesian nonparametrics, statistical learning,
-Monte Carlo methods and numerical optimisation.
+Bayesian (nonparametric) inference, statistical testing, dimensionality reduction techniques and Monte Carlo methods.
 
 :::
 
@@ -68,8 +67,8 @@ Monte Carlo methods and numerical optimisation.
 
 ### Nonlinear Dynamics
 
-Random dynamical systems, chaotic dynamics, complex systems
-and mathematical modelling.
+Random & deterministic dynamical systems, chaotic dynamics, complex systems
+and nonlinear time series analysis.
 
 :::
 
@@ -78,5 +77,3 @@ and mathematical modelling.
 ## Academic background
 
 I hold a PhD and an MSc from the University of the Aegean and a BSc in Mathematics from the University of Ioannina. My doctoral research focused on Bayesian methods for nonlinear dynamical systems.
-
-[Explore my research and publications](research/index.qmd).
