@@ -12,9 +12,6 @@ Quant | Risk Manager
 
 ## About me
 
-:::: {.columns}
-
-::: {.column width="75%"}
 
 I am a quantitative risk consultant at 
 [Qfin Ltd](https://www.qfin.co/), specialising in financial risk model development
@@ -26,11 +23,6 @@ Greece, Italy and Kazakhstan.
 
 My work sits at the intersection of methodological rigour and the practical demands of traded risk environments.
 
-:::
-
-::: {.column width="25%"}
-
-![](images/kk_prof.jpg){.profile-photo}
 
 :::
 
